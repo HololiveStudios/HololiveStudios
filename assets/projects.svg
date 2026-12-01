@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b0d10"/><stop offset="1" stop-color="#11151b"/></linearGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#1a212a"/></pattern>
+<radialGradient id="hg"><stop offset="0" stop-color="#7CFFB2" stop-opacity="0.16"/><stop offset="1" stop-color="#7CFFB2" stop-opacity="0"/></radialGradient><radialGradient id="hc"><stop offset="0" stop-color="#6CC7FF" stop-opacity="0.16"/><stop offset="1" stop-color="#6CC7FF" stop-opacity="0"/></radialGradient><radialGradient id="ha"><stop offset="0" stop-color="#FFB86C" stop-opacity="0.16"/><stop offset="1" stop-color="#FFB86C" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="900" height="520" rx="14" fill="url(#bg)"/>
+<rect width="900" height="520" rx="14" fill="url(#dots)"/>
+<rect x="0.5" y="0.5" width="899" height="519" rx="14" fill="none" stroke="#222a33"/>
+<circle cx="150" cy="300" r="170" fill="url(#hg)"/>
+<text x="150" y="170" font-size="11" fill="#7CFFB2" fill-opacity="0.7" text-anchor="middle" letter-spacing="4">PENSA</text>
+<circle cx="450" cy="130" r="170" fill="url(#hc)"/>
+<text x="450" y="60" font-size="11" fill="#6CC7FF" fill-opacity="0.7" text-anchor="middle" letter-spacing="4">FALA</text>
+<circle cx="750" cy="300" r="170" fill="url(#ha)"/>
+<text x="750" y="160" font-size="11" fill="#FFB86C" fill-opacity="0.7" text-anchor="middle" letter-spacing="4">VENDE</text>
+<line x1="450" y1="320" x2="150" y2="215" stroke="#7CFFB2" stroke-opacity="0.3" stroke-dasharray="3 5"/>
+<circle r="3" fill="#7CFFB2" opacity="0"><animateMotion dur="3.40s" begin="2.17s" repeatCount="indefinite" path="M450 320 L150 215"/><animate attributeName="opacity" values="0;1;1;0" dur="3.40s" begin="2.17s" repeatCount="indefinite"/></circle>
+<line x1="150" y1="215" x2="65" y2="325" stroke="#7CFFB2" stroke-opacity="0.25"/>
+<circle r="2.8" fill="#7CFFB2" opacity="0"><animateMotion dur="3.35s" begin="2.85s" repeatCount="indefinite" path="M150 215 L65 325"/><animate attributeName="opacity" values="0;1;1;0" dur="3.35s" begin="2.85s" repeatCount="indefinite"/></circle>
+<line x1="150" y1="215" x2="230" y2="335" stroke="#7CFFB2" stroke-opacity="0.25"/>
+<circle r="2.8" fill="#7CFFB2" opacity="0"><animateMotion dur="3.50s" begin="3.00s" repeatCount="indefinite" path="M150 215 L230 335"/><animate attributeName="opacity" values="0;1;1;0" dur="3.50s" begin="3.00s" repeatCount="indefinite"/></circle>
+<line x1="150" y1="215" x2="140" y2="435" stroke="#7CFFB2" stroke-opacity="0.25"/>
+<circle r="2.8" fill="#7CFFB2" opacity="0"><animateMotion dur="2.82s" begin="2.09s" repeatCount="indefinite" path="M150 215 L140 435"/><animate attributeName="opacity" values="0;1;1;0" dur="2.82s" begin="2.09s" repeatCount="indefinite"/></circle>
+<circle cx="150" cy="215" r="13" fill="#7CFFB2" fill-opacity="0.18" stroke="#7CFFB2" stroke-width="1.5"/>
+<circle cx="150" cy="215" r="4" fill="#7CFFB2"/>
+<circle cx="150" cy="215" r="13" fill="none" stroke="#7CFFB2" stroke-width="1.5" opacity="0"><animate attributeName="r" values="13;29" dur="4.12s" begin="3.72s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.8;0" dur="4.12s" begin="3.72s" repeatCount="indefinite"/></circle>
+<text x="150" y="193" font-size="13" fill="#e8eef4" text-anchor="middle" font-weight="700">caddin</text>
+<circle cx="65" cy="325" r="9" fill="#7CFFB2" fill-opacity="0.18" stroke="#7CFFB2" stroke-width="1.5"/>
+<circle cx="65" cy="325" r="3" fill="#7CFFB2"/>
+<circle cx="65" cy="325" r="9" fill="none" stroke="#7CFFB2" stroke-width="1.5" opacity="0"><animate attributeName="r" values="9;25" dur="3.13s" begin="0.99s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.8;0" dur="3.13s" begin="0.99s" repeatCount="indefinite"/></circle>
+<text x="65" y="351" font-size="11" fill="#5b6b7a" text-anchor="middle" font-weight="400">pestinha</text>
+<circle cx="230" cy="335" r="10" fill="#7CFFB2" fill-opacity="0.18" stroke="#7CFFB2" stroke-width="1.5"/>
+<circle cx="230" cy="335" r="3" fill="#7CFFB2"/>
+<circle cx="230" cy="335" r="10" fill="none" stroke="#7CFFB2" stroke-width="1.5" opacity="0"><animate attributeName="r" values="10;26" dur="4.35s" begin="0.95s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.8;0" dur="4.35s" begin="0.95s" repeatCount="indefinite"/></circle>
+<text x="230" y="362" font-size="11" fill="#5b6b7a" text-anchor="middle" font-weight="400">jarvis</text>
+<circle cx="140" cy="435" r="8" fill="#7CFFB2" fill-opacity="0.18" stroke="#7CFFB2" stroke-width="1.5"/>
+<circle cx="140" cy="435" r="2" fill="#7CFFB2"/>
+<circle cx="140" cy="435" r="8" fill="none" stroke="#7CFFB2" stroke-width="1.5" opacity="0"><animate attributeName="r" values="8;24" dur="4.50s" begin="3.99s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.8;0" dur="4.50s" begin="3.99s" repeatCount="indefinite"/></circle>
+<text x="140" y="460" font-size="11" fill="#5b6b7a" text-anchor="middle" font-weight="400">ptz-tracker</text>
+<line x1="450" y1="320" x2="450" y2="105" stroke="#6CC7FF" stroke-opacity="0.3" stroke-dasharray="3 5"/>
+<circle r="3" fill="#6CC7FF" opacity="0"><animateMotion dur="3.40s" begin="0.46s" repeatCount="indefinite" path="M450 320 L450 105"/><animate attributeName="opacity" values="0;1;1;0" dur="3.40s" begin="0.46s" repeatCount="indefinite"/></circle>
+<line x1="450" y1="105" x2="355" y2="185" stroke="#6CC7FF" stroke-opacity="0.25"/>
+<circle r="2.8" fill="#6CC7FF" opacity="0"><animateMotion dur="2.83s" begin="2.06s" repeatCount="indefinite" path="M450 105 L355 185"/><animate attributeName="opacity" values="0;1;1;0" dur="2.83s" begin="2.06s" repeatCount="indefinite"/></circle>
+<line x1="450" y1="105" x2="548" y2="185" stroke="#6CC7FF" stroke-opacity="0.25"/>
+<circle r="2.8" fill="#6CC7FF" opacity="0"><animateMotion dur="2.87s" begin="0.28s" repeatCount="indefinite" path="M450 105 L548 185"/><animate attributeName="opacity" values="0;1;1;0" dur="2.87s" begin="0.28s" repeatCount="indefinite"/></circle>
+<circle cx="450" cy="105" r="15" fill="#6CC7FF" fill-opacity="0.18" stroke="#6CC7FF" stroke-width="1.5"/>
+<circle cx="450" cy="105" r="5" fill="#6CC7FF"/>
+<circle cx="450" cy="105" r="15" fill="none" stroke="#6CC7FF" stroke-width="1.5" opacity="0"><animate attributeName="r" values="15;31" dur="4.16s" begin="1.76s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.8;0" dur="4.16s" begin="1.76s" repeatCount="indefinite"/></circle>
+<text x="450" y="81" font-size="13" fill="#e8eef4" text-anchor="middle" font-weight="700">lords</text>
+<circle cx="355" cy="185" r="9" fill="#6CC7FF" fill-opacity="0.18" stroke="#6CC7FF" stroke-width="1.5"/>
+<circle cx="355" cy="185" r="3" fill="#6CC7FF"/>
+<circle cx="355" cy="185" r="9" fill="none" stroke="#6CC7FF" stroke-width="1.5" opacity="0"><animate attributeName="r" values="9;25" dur="4.08s" begin="0.51s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.8;0" dur="4.08s" begin="0.51s" repeatCount="indefinite"/></circle>
+<text x="355" y="211" font-size="11" fill="#5b6b7a" text-anchor="middle" font-weight="400">bot</text>
+<circle cx="548" cy="185" r="10" fill="#6CC7FF" fill-opacity="0.18" stroke="#6CC7FF" stroke-width="1.5"/>
+<circle cx="548" cy="185" r="3" fill="#6CC7FF"/>
+<circle cx="548" cy="185" r="10" fill="none" stroke="#6CC7FF" stroke-width="1.5" opacity="0"><animate attributeName="r" values="10;26" dur="3.31s" begin="2.27s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.8;0" dur="3.31s" begin="2.27s" repeatCount="indefinite"/></circle>
+<text x="548" y="212" font-size="11" fill="#5b6b7a" text-anchor="middle" font-weight="400">teleios</text>
+<line x1="450" y1="320" x2="695" y2="205" stroke="#FFB86C" stroke-opacity="0.3" stroke-dasharray="3 5"/>
+<circle r="3" fill="#FFB86C" opacity="0"><animateMotion dur="3.40s" begin="0.06s" repeatCount="indefinite" path="M450 320 L695 205"/><animate attributeName="opacity" values="0;1;1;0" dur="3.40s" begin="0.06s" repeatCount="indefinite"/></circle>
+<line x1="695" y1="205" x2="815" y2="250" stroke="#FFB86C" stroke-opacity="0.25"/>
+<circle r="2.8" fill="#FFB86C" opacity="0"><animateMotion dur="2.76s" begin="1.88s" repeatCount="indefinite" path="M695 205 L815 250"/><animate attributeName="opacity" values="0;1;1;0" dur="2.76s" begin="1.88s" repeatCount="indefinite"/></circle>
+<line x1="695" y1="205" x2="670" y2="330" stroke="#FFB86C" stroke-opacity="0.25"/>
+<circle r="2.8" fill="#FFB86C" opacity="0"><animateMotion dur="4.04s" begin="3.91s" repeatCount="indefinite" path="M695 205 L670 330"/><animate attributeName="opacity" values="0;1;1;0" dur="4.04s" begin="3.91s" repeatCount="indefinite"/></circle>
+<line x1="695" y1="205" x2="800" y2="360" stroke="#FFB86C" stroke-opacity="0.25"/>
+<circle r="2.8" fill="#FFB86C" opacity="0"><animateMotion dur="2.61s" begin="1.32s" repeatCount="indefinite" path="M695 205 L800 360"/><animate attributeName="opacity" values="0;1;1;0" dur="2.61s" begin="1.32s" repeatCount="indefinite"/></circle>
+<line x1="695" y1="205" x2="735" y2="455" stroke="#FFB86C" stroke-opacity="0.25"/>
+<circle r="2.8" fill="#FFB86C" opacity="0"><animateMotion dur="3.76s" begin="1.89s" repeatCount="indefinite" path="M695 205 L735 455"/><animate attributeName="opacity" values="0;1;1;0" dur="3.76s" begin="1.89s" repeatCount="indefinite"/></circle>
+<circle cx="695" cy="205" r="11" fill="#FFB86C" fill-opacity="0.18" stroke="#FFB86C" stroke-width="1.5"/>
+<circle cx="695" cy="205" r="3" fill="#FFB86C"/>
+<circle cx="695" cy="205" r="11" fill="none" stroke="#FFB86C" stroke-width="1.5" opacity="0"><animate attributeName="r" values="11;27" dur="3.87s" begin="0.73s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.8;0" dur="3.87s" begin="0.73s" repeatCount="indefinite"/></circle>
+<text x="695" y="185" font-size="13" fill="#e8eef4" text-anchor="middle" font-weight="700">imperiocorte</text>
+<circle cx="815" cy="250" r="10" fill="#FFB86C" fill-opacity="0.18" stroke="#FFB86C" stroke-width="1.5"/>
+<circle cx="815" cy="250" r="3" fill="#FFB86C"/>
+<circle cx="815" cy="250" r="10" fill="none" stroke="#FFB86C" stroke-width="1.5" opacity="0"><animate attributeName="r" values="10;26" dur="2.64s" begin="0.28s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.8;0" dur="2.64s" begin="0.28s" repeatCount="indefinite"/></circle>
+<text x="815" y="277" font-size="11" fill="#5b6b7a" text-anchor="middle" font-weight="400">cris-dashboard</text>
+<circle cx="670" cy="330" r="10" fill="#FFB86C" fill-opacity="0.18" stroke="#FFB86C" stroke-width="1.5"/>
+<circle cx="670" cy="330" r="3" fill="#FFB86C"/>
+<circle cx="670" cy="330" r="10" fill="none" stroke="#FFB86C" stroke-width="1.5" opacity="0"><animate attributeName="r" values="10;26" dur="2.57s" begin="1.42s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.8;0" dur="2.57s" begin="1.42s" repeatCount="indefinite"/></circle>
+<text x="670" y="357" font-size="11" fill="#5b6b7a" text-anchor="middle" font-weight="400">pdv</text>
+<circle cx="800" cy="360" r="9" fill="#FFB86C" fill-opacity="0.18" stroke="#FFB86C" stroke-width="1.5"/>
+<circle cx="800" cy="360" r="3" fill="#FFB86C"/>
+<circle cx="800" cy="360" r="9" fill="none" stroke="#FFB86C" stroke-width="1.5" opacity="0"><animate attributeName="r" values="9;25" dur="3.53s" begin="2.01s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.8;0" dur="3.53s" begin="2.01s" repeatCount="indefinite"/></circle>
+<text x="800" y="386" font-size="11" fill="#5b6b7a" text-anchor="middle" font-weight="400">superips</text>
+<circle cx="735" cy="455" r="8" fill="#FFB86C" fill-opacity="0.18" stroke="#FFB86C" stroke-width="1.5"/>
+<circle cx="735" cy="455" r="2" fill="#FFB86C"/>
+<circle cx="735" cy="455" r="8" fill="none" stroke="#FFB86C" stroke-width="1.5" opacity="0"><animate attributeName="r" values="8;24" dur="2.79s" begin="0.52s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.8;0" dur="2.79s" begin="0.52s" repeatCount="indefinite"/></circle>
+<text x="735" y="480" font-size="11" fill="#5b6b7a" text-anchor="middle" font-weight="400">contextforge</text>
+<line x1="150" y1="215" x2="450" y2="105" stroke="#5b6b7a" stroke-opacity="0.12" stroke-dasharray="2 6"/>
+<line x1="450" y1="105" x2="695" y2="205" stroke="#5b6b7a" stroke-opacity="0.12" stroke-dasharray="2 6"/>
+<line x1="230" y1="335" x2="670" y2="330" stroke="#5b6b7a" stroke-opacity="0.12" stroke-dasharray="2 6"/>
+<circle cx="450" cy="320" r="34" fill="none" stroke="#e8eef4" stroke-opacity="0.12"/><circle cx="450" cy="320" r="18" fill="#0b0d10" stroke="#e8eef4" stroke-width="1.5"/>
+<circle cx="450" cy="320" r="18" fill="none" stroke="#e8eef4" opacity="0"><animate attributeName="r" values="18;48" dur="3s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.6;0" dur="3s" repeatCount="indefinite"/></circle>
+<text x="450" y="325" font-size="12" font-weight="700" fill="#e8eef4" text-anchor="middle">cf</text>
+</svg>
