@@ -1,61 +1,114 @@
 <div align="center">
 
-# carlos fallen
-
-**I build tools for real businesses.**
-<br>
-WhatsApp bots · delivery platforms · native desktop apps · AI pipelines
-
-<sub>Full-stack · Systems · Edge</sub>
-
-<br>
-
-[github](https://github.com/carlosfallen) &nbsp;·&nbsp; [linkedin](https://www.linkedin.com/in/caugustofc/) &nbsp;·&nbsp; [email](mailto:ca88321499@gmail.com)
+<img src="assets/header.svg" alt="carlos fallen" width="100%">
 
 </div>
 
 <br>
 
----
+```console
+$ whoami
+carlos — full-stack, mas com vício em sistemas
 
-### Stack
+$ cat /etc/motd
+Eu construo ferramentas para negócios de verdade:
+barbearias, salões, lojas, clínicas.
+E nas horas vagas, criaturas digitais que aprendem sozinhas.
+
+$ uptime
+shipping > polishing. sempre.
+```
+
+<br>
+
+## 🧬 Três espécies que eu crio
 
 <table>
-<tr><td><sub>WEB</sub></td><td>React · TypeScript · Astro · SolidJS · Qwik · Tailwind · Vite</td></tr>
-<tr><td><sub>SERVER</sub></td><td>Bun · Node · Go · Rust (Axum) · Hono</td></tr>
-<tr><td><sub>NATIVE</sub></td><td>C · C++ (Qt) · Kotlin · Compose · Capacitor</td></tr>
-<tr><td><sub>AI</sub></td><td>Gemini · llama.cpp · Whisper · Baileys · NLP</td></tr>
-<tr><td><sub>EDGE</sub></td><td>Cloudflare (Workers, D1, R2, KV) · Firebase</td></tr>
-<tr><td><sub>DATA</sub></td><td>PostgreSQL · SQLite · LibSQL · Supabase · Qdrant · Drizzle</td></tr>
+<tr>
+<td width="33%" valign="top">
+
+**Os que pensam**
+
+Redes neurais spiking, memória distribuída, bichinhos que sentem o ambiente e aprendem localmente.
+
+<sub>C11 · SNN · SDM · llama.cpp</sub>
+
+</td>
+<td width="33%" valign="top">
+
+**Os que falam**
+
+Bots de WhatsApp com LLM, guardrails e CRM. Atendem cliente às 3 da manhã sem reclamar.
+
+<sub>Go · Rust · Bun · Gemini</sub>
+
+</td>
+<td width="33%" valign="top">
+
+**Os que vendem**
+
+SaaS e PDVs que o dono do negócio realmente abre todo dia. Agenda, caixa, relatório.
+
+<sub>Astro · React · D1 · Qt</sub>
+
+</td>
+</tr>
 </table>
 
----
+<br>
 
-### Selected work
+## 🔬 Bestiário
 
-**Business systems**
+> Cada projeto é um bicho diferente. Alguns mordem.
 
-- [**lords**](https://github.com/carlosfallen/lords) — multi-tenant WhatsApp CRM. Bun, Go, Rust, React, Qdrant.
-- [**bot**](https://github.com/carlosfallen/bot) — WhatsApp bot with Gemini routing, policy engine and guardrails.
-- [**imperiocorte**](https://github.com/carlosfallen/imperiocorte) — barbershop scheduling SaaS. Astro, SolidJS, D1.
-- [**cris-dashboard**](https://github.com/carlosfallen/cris-dashboard) — salon management with four portals. React, Workers, D1.
-- [**Teleios-main**](https://github.com/carlosfallen/Teleios-main) — document portal, Rust API, Go WhatsApp service.
-- [**superips**](https://github.com/carlosfallen/superips) — network inventory and live monitoring, with Android app.
+### Os que pensam
 
-**Native & systems**
+| | |
+|---|---|
+| 🫀 **[caddin](https://github.com/carlosfallen/caddin)** | Organismo digital no desktop. Rede spiking, memória esparsa, sensores e voz sintetizada. Está vivo. |
+| 🐾 **[pestinha-main](https://github.com/carlosfallen/pestinha-main)** | Pet virtual com 470 neurônios que aprende com você e se joga pelas janelas. |
+| 🤖 **[jarvis_system](https://github.com/carlosfallen/jarvis_system)** | Assistente local em C23: roteador de modelos GGUF, memória em SQLite, áudio via ALSA. |
+| 👁️ **[PTZ-Tracker](https://github.com/carlosfallen/PTZ-Tracker-Person-YOLO)** | YOLOv8 que enxerga uma pessoa e move a câmera para segui-la. |
 
-- [**PDV**](https://github.com/carlosfallen/PDV) — point of sale for small retail. C++17, Qt, SQLite.
-- [**PTZ-Tracker-Person-YOLO**](https://github.com/carlosfallen/PTZ-Tracker-Person-YOLO) — person detection driving a PTZ camera. Qt 6, OpenCV.
-- [**jarvis_system**](https://github.com/carlosfallen/jarvis_system) — local AI assistant in C23 with llama.cpp and NATS.
+### Os que falam
 
-**Experiments**
+| | |
+|---|---|
+| 💬 **[lords](https://github.com/carlosfallen/lords)** | CRM multi-tenant de WhatsApp. Bun, Go, Rust e busca vetorial. O mais ambicioso. |
+| 🧠 **[bot](https://github.com/carlosfallen/bot)** | Bot comercial com roteamento por Gemini, política de respostas e embeddings locais. |
+| 🕊️ **[Teleios-main](https://github.com/carlosfallen/Teleios-main)** | Ecossistema de portais, API em Rust e serviço de WhatsApp em Go. |
 
-- [**caddin**](https://github.com/carlosfallen/caddin) — a desktop digital organism: spiking neural network, sparse distributed memory, synthesized voice.
-- [**pestinha-main**](https://github.com/carlosfallen/pestinha-main) — virtual pet with a 470-neuron SNN that learns locally.
-- [**contextforge**](https://github.com/carlosfallen/contextforge) — turns GitHub repos into structured XML for LLMs.
+### Os que vendem
 
----
+| | |
+|---|---|
+| ✂️ **[imperiocorte](https://github.com/carlosfallen/imperiocorte)** | Agendamento de barbearia com fluxo público e painel admin. Astro + Solid + D1. |
+| 💇 **[cris-dashboard](https://github.com/carlosfallen/cris-dashboard)** | Gestão de salão com quatro portais: cliente, recepção, profissional e admin. |
+| 🧾 **[PDV](https://github.com/carlosfallen/PDV)** | Frente de caixa nativa em C++/Qt para lojas pequenas. Sem navegador, sem desculpa. |
+| 📡 **[superips](https://github.com/carlosfallen/superips)** | Inventário e monitoramento de rede em tempo real, com app Android. |
+| 🧰 **[contextforge](https://github.com/carlosfallen/contextforge)** | Transforma repositórios em XML para LLMs, com contagem de tokens. |
+
+<br>
+
+## ⌨️ Fala comigo em
+
+```text
+frontend   ▰▰▰▰▰▰▰▰▱▱   React · TypeScript · Astro · Solid · Qwik
+backend    ▰▰▰▰▰▰▰▰▰▱   Bun · Go · Rust · Hono · Node
+nativo     ▰▰▰▰▰▰▰▱▱▱   C · C++ · Qt · Kotlin · SDL2
+ia         ▰▰▰▰▰▰▰▱▱▱   Gemini · llama.cpp · Whisper · NLP
+edge       ▰▰▰▰▰▰▰▰▱▱   Cloudflare · D1 · R2 · Firebase
+dados      ▰▰▰▰▰▰▰▰▱▱   Postgres · SQLite · Qdrant · Drizzle
+```
+
+<br>
+
+## 📡 Sinal
 
 <div align="center">
-<sub>less framework, more product.</sub>
+
+[**github**](https://github.com/carlosfallen) &nbsp;/&nbsp; [**linkedin**](https://www.linkedin.com/in/caugustofc/) &nbsp;/&nbsp; [**email**](mailto:ca88321499@gmail.com)
+
+<sub>feito à mão, em C quando dá.</sub>
+
 </div>
